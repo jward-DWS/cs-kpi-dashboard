@@ -1,9 +1,89 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23 15:38:08",
+    "last_updated": "2026-12-24 15:32:37",
     "record_count": 1000
   },
   "data": [
+    {
+      "links": [],
+      "on_hold_status": "No",
+      "order_total": "1020.93",
+      "sales_order_number": "SO8352",
+      "shipping_method_name": "XPO",
+      "target_ship_date": "2026-12-29",
+      "transaction_date": "2026-12-23",
+      "transaction_id": "1035054",
+      "days_order_entry": null,
+      "days_order_confirmation": null,
+      "days_fulfillment": null,
+      "days_late_early": null,
+      "on_time_delivery": "Pending",
+      "percent_shipping_cost": 0.0
+    },
+    {
+      "links": [],
+      "on_hold_status": "No",
+      "order_total": "31307.8",
+      "sales_order_number": "SO8350",
+      "shipping_method_name": "CC Truck",
+      "target_ship_date": "2027-01-04",
+      "transaction_date": "2026-12-23",
+      "transaction_id": "1034849",
+      "days_order_entry": null,
+      "days_order_confirmation": null,
+      "days_fulfillment": null,
+      "days_late_early": null,
+      "on_time_delivery": "Pending",
+      "percent_shipping_cost": 0.0
+    },
+    {
+      "links": [],
+      "on_hold_status": "No",
+      "order_total": "2700",
+      "sales_order_number": "SO8354",
+      "shipping_method_name": "Will Call",
+      "target_ship_date": "2027-01-11",
+      "transaction_date": "2026-12-23",
+      "transaction_id": "1035285",
+      "days_order_entry": null,
+      "days_order_confirmation": null,
+      "days_fulfillment": null,
+      "days_late_early": null,
+      "on_time_delivery": "Pending",
+      "percent_shipping_cost": 0.0
+    },
+    {
+      "links": [],
+      "on_hold_status": "No",
+      "order_total": "4467.2",
+      "sales_order_number": "SO8353",
+      "shipping_method_name": "Will Call",
+      "target_ship_date": "2027-01-06",
+      "transaction_date": "2026-12-23",
+      "transaction_id": "1035279",
+      "days_order_entry": null,
+      "days_order_confirmation": null,
+      "days_fulfillment": null,
+      "days_late_early": null,
+      "on_time_delivery": "Pending",
+      "percent_shipping_cost": 0.0
+    },
+    {
+      "links": [],
+      "on_hold_status": "No",
+      "order_total": "2500.28",
+      "sales_order_number": "SO8351",
+      "shipping_method_name": "CC Truck",
+      "target_ship_date": "2027-01-06",
+      "transaction_date": "2026-12-23",
+      "transaction_id": "1034850",
+      "days_order_entry": null,
+      "days_order_confirmation": null,
+      "days_fulfillment": null,
+      "days_late_early": null,
+      "on_time_delivery": "Pending",
+      "percent_shipping_cost": 0.0
+    },
     {
       "links": [],
       "on_hold_status": "No",
@@ -285,6 +365,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-22",
       "on_hold_status": "No",
       "order_total": "1519.8",
       "sales_order_number": "SO8329",
@@ -295,8 +376,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 0,
+      "on_time_delivery": "On Time",
       "percent_shipping_cost": 0.0
     },
     {
@@ -724,10 +805,10 @@
     {
       "links": [],
       "on_hold_status": "No",
-      "order_total": "7829.25",
+      "order_total": "2879.25",
       "sales_order_number": "SO8301",
       "shipping_method_name": "Will Call",
-      "target_ship_date": "2026-12-23",
+      "target_ship_date": "2026-12-30",
       "transaction_date": "2026-12-11",
       "transaction_id": "1023758",
       "days_order_entry": null,
@@ -972,6 +1053,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-23",
       "on_hold_status": "No",
       "order_total": "3059.28",
       "sales_order_number": "SO8283",
@@ -983,8 +1065,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 0,
+      "on_time_delivery": "On Time",
       "percent_shipping_cost": 39.28
     },
     {
@@ -1274,6 +1356,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-23",
       "on_hold_status": "No",
       "order_total": "12240",
       "sales_order_number": "SO8269",
@@ -1284,8 +1367,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 0,
+      "on_time_delivery": "On Time",
       "percent_shipping_cost": 0.0
     },
     {
@@ -1409,6 +1492,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-23",
       "on_hold_status": "No",
       "order_total": "2834.22",
       "sales_order_number": "SO8268",
@@ -1419,8 +1503,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 1,
+      "on_time_delivery": "Late",
       "percent_shipping_cost": 0.0
     },
     {
@@ -2574,6 +2658,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-23",
       "on_hold_status": "No",
       "order_total": "7641.69",
       "sales_order_number": "SO8192",
@@ -2584,8 +2669,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 1,
+      "on_time_delivery": "Late",
       "percent_shipping_cost": 0.0
     },
     {
@@ -2910,6 +2995,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-23",
       "on_hold_status": "No",
       "order_total": "6565.29",
       "sales_order_number": "SO8172",
@@ -2920,8 +3006,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 1,
+      "on_time_delivery": "Late",
       "percent_shipping_cost": 0.0
     },
     {
@@ -13757,6 +13843,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-08-18",
       "on_hold_status": "No",
       "order_total": "3120",
       "sales_order_number": "SO7511",
@@ -13767,8 +13854,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": -37,
+      "on_time_delivery": "On Time",
       "percent_shipping_cost": 0.0
     },
     {
@@ -17106,96 +17193,6 @@
       "days_fulfillment": null,
       "days_late_early": 0,
       "on_time_delivery": "On Time",
-      "percent_shipping_cost": 0.0
-    },
-    {
-      "links": [],
-      "actual_ship_date": "2026-08-12",
-      "on_hold_status": "No",
-      "order_total": "882",
-      "po_received_date": "2026-07-28",
-      "sales_order_number": "SO7313",
-      "shipping_method_name": "Customer Carrier",
-      "target_ship_date": "2026-08-10",
-      "transaction_date": "2026-07-28",
-      "transaction_id": "893756",
-      "days_order_entry": 0,
-      "days_order_confirmation": null,
-      "days_fulfillment": null,
-      "days_late_early": 2,
-      "on_time_delivery": "Late",
-      "percent_shipping_cost": 0.0
-    },
-    {
-      "links": [],
-      "actual_ship_date": "2026-07-27",
-      "on_hold_status": "No",
-      "order_confirmed_date": "2026-07-25",
-      "order_total": "1677.5",
-      "sales_order_number": "SO7296",
-      "shipping_method_name": "Will Call",
-      "target_ship_date": "2026-08-04",
-      "transaction_date": "2026-07-27",
-      "transaction_id": "892625",
-      "days_order_entry": null,
-      "days_order_confirmation": null,
-      "days_fulfillment": 2,
-      "days_late_early": -8,
-      "on_time_delivery": "On Time",
-      "percent_shipping_cost": 0.0
-    },
-    {
-      "links": [],
-      "actual_ship_date": "2026-08-10",
-      "on_hold_status": "No",
-      "order_total": "372.96",
-      "po_received_date": "2026-07-27",
-      "sales_order_number": "SO7298",
-      "shipping_method_name": "Will Call",
-      "target_ship_date": "2026-08-07",
-      "transaction_date": "2026-07-27",
-      "transaction_id": "892681",
-      "days_order_entry": 0,
-      "days_order_confirmation": null,
-      "days_fulfillment": null,
-      "days_late_early": 3,
-      "on_time_delivery": "Late",
-      "percent_shipping_cost": 0.0
-    },
-    {
-      "links": [],
-      "actual_ship_date": "2026-08-07",
-      "on_hold_status": "No",
-      "order_total": "1853.26",
-      "po_received_date": "2026-07-27",
-      "sales_order_number": "SO7306",
-      "shipping_method_name": "XPO",
-      "target_ship_date": "2026-08-06",
-      "transaction_date": "2026-07-27",
-      "transaction_id": "893058",
-      "days_order_entry": 0,
-      "days_order_confirmation": null,
-      "days_fulfillment": null,
-      "days_late_early": 1,
-      "on_time_delivery": "Late",
-      "percent_shipping_cost": 0.0
-    },
-    {
-      "links": [],
-      "actual_ship_date": "2026-08-06",
-      "on_hold_status": "No",
-      "order_total": "1398.56",
-      "po_received_date": "2026-07-27",
-      "sales_order_number": "SO7299",
-      "shipping_method_name": "CC Truck",
-      "target_ship_date": "2026-07-31",
-      "transaction_date": "2026-07-27",
-      "transaction_id": "892686",
-      "days_order_entry": 0,
-      "days_order_confirmation": null,
-      "days_fulfillment": null,
-      "days_late_early": 6,
-      "on_time_delivery": "Late",
       "percent_shipping_cost": 0.0
     }
   ]
