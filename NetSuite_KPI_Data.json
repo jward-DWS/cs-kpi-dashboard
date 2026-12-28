@@ -1,9 +1,25 @@
 {
   "metadata": {
-    "last_updated": "2026-12-27 15:12:16",
+    "last_updated": "2026-12-28 18:47:21",
     "record_count": 1000
   },
   "data": [
+    {
+      "links": [],
+      "on_hold_status": "No",
+      "order_total": "1323.19",
+      "sales_order_number": "SO8355",
+      "shipping_method_name": "GI Drayage-3rd",
+      "target_ship_date": "2027-01-07",
+      "transaction_date": "2026-12-28",
+      "transaction_id": "1035905",
+      "days_order_entry": null,
+      "days_order_confirmation": null,
+      "days_fulfillment": null,
+      "days_late_early": null,
+      "on_time_delivery": "Pending",
+      "percent_shipping_cost": 0.0
+    },
     {
       "links": [],
       "on_hold_status": "No",
@@ -234,11 +250,10 @@
     {
       "links": [],
       "on_hold_status": "No",
-      "order_total": "6758.72",
+      "order_total": "5513.4",
       "sales_order_number": "SO8340",
-      "shipping_cost": "1245.32",
-      "shipping_method_name": "R&L CARRIERS",
-      "target_ship_date": "2026-12-22",
+      "shipping_method_name": "Will Call",
+      "target_ship_date": "2027-01-04",
       "transaction_date": "2026-12-21",
       "transaction_id": "1031517",
       "days_order_entry": null,
@@ -246,7 +261,7 @@
       "days_fulfillment": null,
       "days_late_early": null,
       "on_time_delivery": "Pending",
-      "percent_shipping_cost": 18.43
+      "percent_shipping_cost": 0.0
     },
     {
       "links": [],
@@ -1744,6 +1759,7 @@
     },
     {
       "links": [],
+      "actual_ship_date": "2026-12-23",
       "on_hold_status": "No",
       "order_total": "5660.01",
       "sales_order_number": "SO8247",
@@ -1754,8 +1770,8 @@
       "days_order_entry": null,
       "days_order_confirmation": null,
       "days_fulfillment": null,
-      "days_late_early": null,
-      "on_time_delivery": "Pending",
+      "days_late_early": 1,
+      "on_time_delivery": "Late",
       "percent_shipping_cost": 0.0
     },
     {
@@ -17175,24 +17191,6 @@
       "days_fulfillment": null,
       "days_late_early": 4,
       "on_time_delivery": "Late",
-      "percent_shipping_cost": 0.0
-    },
-    {
-      "links": [],
-      "actual_ship_date": "2026-07-30",
-      "on_hold_status": "No",
-      "order_total": "884.22",
-      "po_received_date": "2026-07-28",
-      "sales_order_number": "SO7315",
-      "shipping_method_name": "Will Call",
-      "target_ship_date": "2026-07-30",
-      "transaction_date": "2026-07-28",
-      "transaction_id": "893972",
-      "days_order_entry": 0,
-      "days_order_confirmation": null,
-      "days_fulfillment": null,
-      "days_late_early": 0,
-      "on_time_delivery": "On Time",
       "percent_shipping_cost": 0.0
     }
   ]
